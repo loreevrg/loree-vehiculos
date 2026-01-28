@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Formulario de Ingreso</h1>
+    <form action="nueva.html" method="GET">
+        <label for="propietario">Propietario:</label>
+<input type="text" name="propietario" placeholder="Nombre del propietario" required>
+<br>
+        <label for="placa">Placa:</label>
+        <input type="text" name="placa" placeholder="Placa del vehículo" required>
+        <br>
+        <br>
+        <label for="modelo">Marca:</label>
+        <select name="selecciones" id="">
+            <option value="" disabled selected>Selecciona la marca</option>
+            <option value="toyota">Toyota</option>
+            <option value="nissan">Nissan</option>
+            <option value="bmw">BMW</option>
+            <option value="honda">Honda</option> 
+        </select>
+        <br>
+        <label for="modelo">Modelo:</label>
+        <input type="text" name="modelo" placeholder="Modelo del vehículo" required>
+        <br>
+        <br>
+        <label for="modelo">Tipo de servicio:</label><br>
+        <input type="checkbox" name="opcion">
+        <label for="opcion">aceite</label><br>
+        <input type="checkbox" name="opcion">
+        <label for="opcion">balanceo</label><br>
+        <input type="checkbox" name="opcion">
+        <label for="opcion">alineo</label><br>
+        <input type="checkbox" name="opcion">
+        <label for="opcion">lavado</label><br>
+        <br>
+        <!--Los botones de tipo radio funcionan como si fueran un conjunto, por lo tanto les pondre el mismo name-->
+        <label for="carrera">Servicio</label> <br>
+        <input type="radio" name="pub"> publico 
+        <input type="radio" name="priv"> privado <br>
+        <br>   
+        <input type="submit" value="Enviar">
+    </form>
+</body>
+</html>
